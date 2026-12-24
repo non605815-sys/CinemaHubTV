@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#090D16</color>
+    <color name="sidebar_bg">#0D1320</color>
+    <color name="surface_card">#161F31</color>
+    <color name="surface_focused">#22304B</color>
+    <color name="stroke_idle">#22FFFFFF</color>
+    <color name="accent">#3B82F6</color>
+    <color name="accent_dark">#2563EB</color>
+    <color name="rating_gold">#FBBF24</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_muted">#7C8BA1</color>
+</resources>

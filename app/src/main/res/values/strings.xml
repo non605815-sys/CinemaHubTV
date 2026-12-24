@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KinoHub TV</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_movies">Фильмы</string>
+    <string name="nav_series">Сериалы</string>
+    <string name="nav_channels">ТВ / IPTV</string>
+    <string name="nav_search">Поиск</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_history">История</string>
+    <string name="nav_sources">Источники</string>
+    <string name="rail_continue">Продолжить просмотр</string>
+    <string name="action_watch">Смотреть</string>
+    <string name="action_details">Подробнее</string>
+    <string name="action_favorite">☆ В избранное</string>
+    <string name="action_external_player">Внешний плеер</string>
+    <string name="episodes_title">Серии</string>
+    <string name="search_hint">Введите название, жанр или год…</string>
+    <string name="empty_section">Пока пусто. Добавьте избранное или подключите M3U/JSON источник.</string>
+    <string name="sources_title">Источники и настройки</string>
+</resources>
